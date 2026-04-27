@@ -1,0 +1,26 @@
+#blink {
+  animation: blinker 5s ease-in-out infinite;
+}
+
+@keyframes blinker {
+  0% { opacity: 0; }
+  25% { opacity: 1; }
+  50% { opacity: 0; }
+  75% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+input[type="text"]
+{
+    width: 100%;
+}
+
+label
+{
+    color: white;
+}
+
+small
+{
+    color: yellow;
+}

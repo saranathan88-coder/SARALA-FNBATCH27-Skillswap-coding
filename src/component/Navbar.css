@@ -1,0 +1,8 @@
+@media screen and (max-width: 767px) {
+  /* Styles for mobile devices */
+  #myLinks
+  {
+    display: block;
+    /* padding: 10px;  */
+  }
+}

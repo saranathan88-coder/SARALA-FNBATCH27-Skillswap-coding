@@ -1,0 +1,24 @@
+/* body {
+  margin: 0;
+  overflow: hidden; /* Prevent scrollbars from moving shapes */
+  /* background: hsl(0, 3%, 94%); */
+/* }  */
+
+#shape {
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  background: rgba(150, 199, 232, 0.916);
+  bottom: -150px;
+  animation: floatUp 10s infinite linear;
+}
+
+/* Different positions and delays for each shape */
+#shape:nth-child(1) { left: 20%; animation-duration: 12s; }
+#shape:nth-child(2) { left: 50%; width: 150px; height: 150px; animation-delay: 2s; }
+#shape:nth-child(3) { left: 80%; animation-duration: 8s; animation-delay: 4s; }
+
+@keyframes floatUp {
+  0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(-120vh) rotate(720deg); opacity: 0; }
+}

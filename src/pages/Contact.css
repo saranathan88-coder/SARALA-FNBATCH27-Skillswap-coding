@@ -1,0 +1,20 @@
+  #scroll-container {
+    /* height: 300px;  */
+    /* Set height of the viewing area */
+    overflow: hidden;
+    /* position: relative; */
+    border: 1px solid #ccc;
+  }
+   #scroll-images {
+    /* position: absolute; */
+    /* width: 100%; */
+    animation: scroll-up 8s linear infinite;
+  }
+   #scroll-images img {
+    /* width: 100%; */
+    display: flex;
+  }
+  @keyframes scroll-up {
+    0% { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+  }
